@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>مجمع عيادات الأسنان لطب وتقويم الأسنان</title>
+        <link href="https://fonts.googleapis.com/css2?family=Cairo&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <div class="container" style="height: 100px;">
+            <div class="logo" style="color: brown;">مجمع عيادات شعاع لطب الأسنان</div>
+            <nav>
+                <ul >
+                    <li ><a  style="color: rgb(12, 221, 58);" href="#home">الرئيسية</a></li>
+                    <li ><a  style="color: rgb(12, 221, 58);" href="#about">من نحن</a></li>
+                    <li ><a  style="color: rgb(12, 221, 58);" href="#services">خدماتنا</a></li>
+                    <li ><a  style="color: rgb(12, 221, 58);" href="#doctors">أطباؤنا</a></li>
+                    <li ><a  style="color: rgb(12, 221, 58);" href="#appointment">حجز موعد</a></li>
+                    <li ><a  style="color: rgb(12, 221, 58);" href="#contact">تواصل معنا</a></li>
+  <img src="img/2.jpg" class="fixed-image right-image" alt="صورة يمين">
+
+  <!-- صورة في أعلى اليسار -->
+  <img src="img/2.jpg" class="fixed-image left-image" alt="صورة يسار">
+
+                </ul>
+               <!-- صورة في أعلى اليمين -->
+
+  <!-- محتوى للتجربة -->
+  <div style="height: 2000px;">
+  </div>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container" style="color: rgb(12, 43, 221); padding-top: 10px;">
+            <h1 >ابتسامتك تبدأ من هنا</h1>
+            <p>نقدم أفضل خدمات طب الأسنان بأحدث التقنيات واحترافية عالية.</p>
+            <a href="#appointment" class="btn-primary" style="margin-top: 50px;">احجز موعدك الآن</a>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container" style="color: rgb(12, 43, 221);">
+            <h2>من نحن</h2>
+            <p>
+                مجمع عيادات  شعاع الأسنان هو مركز متخصص في تقديم خدمات طب الأسنان بكل تخصصاته، مع فريق طبي متخصص وأجهزة حديثة لضمان أفضل رعاية صحية لأسنانك.
+            </p>
+        </div>
+    </section>
+
+    <section id="services" class="section bg-light">
+        <div class="container">
+            <h2>خدماتنا</h2>
+            <ul class="services-list">
+                <li>تنظيف الأسنان والتلميع</li>
+                <li>حشوات تجميلية وتقويم</li>
+                <li>زراعة الأسنان</li>
+                <li>علاج اللثة</li>
+                <li>تبييض الأسنان</li>
+                <li>علاج عصب الأسنان</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="doctors" class="section">
+        <div class="container">
+            <h2 style="color: crimson;">صور من عياداتنا</h2>
+            <div class="doctors-grid">
+                <div class="doctor-card">
+                    <img src="img/1.jpg" alt="" />
+                
+                </div>
+                <div class="doctor-card">
+                 <div class="doctor-card">
+                    <img src="img/3.jpg" alt="" />
+                
+                </div>
+                <div class="doctor-card">
+                    <img src="img/4.jpg" alt="" />
+                
+                </div>
+                 <div class="doctor-card">
+                    <img src="img/5.jpg" alt="" />
+                
+                </div>
+            </div>
+             <div class="doctor-card">
+                    <img src="img/6.jpg" alt="" />
+                
+                </div>
+              
+                 <div class="doctor-card">
+                    <img src="img/8.jpg" alt="" />
+                
+                </div>
+                 <div class="doctor-card">
+                    <img src="img/9.jpg" alt="" />
+                
+                </div>
+        </div>
+    </section>
+
+    <section id="appointment" class="section bg-light">
+        <div class="container">
+            <h2>حجز موعد</h2>
+            <form id="appointmentForm">
+                <label for="name">الاسم الكامل:</label>
+                <input type="text" id="name" name="name" required />
+
+                <label for="phone">رقم الهاتف:</label>
+                <input type="tel" id="phone" name="phone" required />
+
+                <label for="date">تاريخ الموعد:</label>
+                <input type="date" id="date" name="date" required />
+
+                <label for="service">نوع الخدمة:</label>
+                <select id="service" name="service" required>
+                    <option value="">اختر الخدمة</option>
+                    <option>تنظيف الأسنان والتلميع</option>
+                    <option>حشوات تجميلية وتقويم</option>
+                    <option>زراعة الأسنان</option>
+                    <option>علاج اللثة</option>
+                    <option>تبييض الأسنان</option>
+                    <option>علاج عصب الأسنان</option>
+                </select>
+
+                <button type="submit" class="btn-primary">إرسال</button>
+            </form>
+            <p id="formMessage" class="form-message"></p>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>تواصل معنا</h2>
+            <p>📍 العنوان:   -خميس مشيط طريق الملك فهد</p>
+            <p>📞 الهاتف: 0172361111</p>
+            <p>📧 البريد الإلكتروني: a.omaes11@gmail.com</p>
+
+             <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d973535.1520592753!2d41.9729252!3d17.6088269!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15fb5754c361837f%3A0xa5e0ddf7a98308a4!2z2YXYrNmF2Lkg2LTYudin2Lkg2KfZhNi32KjZig!5e0!3m2!1sar!2ssa!4v1759854168282!5m2!1sar!2ssa" 
+                    width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+
+
+        </div>
+    </section>
+
+
+    <footer>
+        <div class="container">
+            <p>© 2025 مجمع عيادات شعاع الأسنان - جميع الحقوق محفوظة</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
